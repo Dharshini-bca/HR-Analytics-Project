@@ -51,5 +51,8 @@ This is descriptive exploratory analysis, not an attrition prediction model. The
 ## Run locally
 ```bash
 pip install -r requirements.txt
+## Conclusion
+
+This project demonstrates the use of Python for exploring and understanding HR data. The analysis identifies key patterns in employee status, performance, department distribution, survey scores, and training outcomes. These findings provide useful insights into workforce trends and support data-driven HR decision-making.
 jupyter notebook HR_Analytics_Analysis.ipynb
 ```
